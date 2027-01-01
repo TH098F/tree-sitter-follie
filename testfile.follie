@@ -1,0 +1,6 @@
+makeVector<T>(): Vec<T> {
+    len = 0;
+    data = null;
+}
+
+string test = "hello world";

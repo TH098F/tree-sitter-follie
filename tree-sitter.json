@@ -1,0 +1,46 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "follie",
+      "camelcase": "Follie",
+      "title": "Follie",
+      "scope": "source.follie",
+      "file-types": [
+        "fl",
+        "foll",
+        "folli",
+        "follie",
+        "fol"
+      ],
+      "injection-regex": "^follie$",
+      "class-name": "TreeSitterFollie"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "x",
+    "description": "Follie treesitter parser",
+    "authors": [
+      {
+        "name": "TH098",
+        "email": "x",
+        "url": "x"
+      }
+    ],
+    "links": {
+      "repository": "x",
+      "funding": "x"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "java": false,
+    "node": false,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}
