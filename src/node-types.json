@@ -1,5 +1,28 @@
 [
   {
+    "type": "constCoproductMember",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "expr",
+          "named": true
+        },
+        {
+          "type": "ident",
+          "named": true
+        },
+        {
+          "type": "type",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "coproductCtorExpr",
     "named": true,
     "fields": {},
@@ -31,15 +54,11 @@
       "required": false,
       "types": [
         {
-          "type": "expr",
+          "type": "constCoproductMember",
           "named": true
         },
         {
-          "type": "ident",
-          "named": true
-        },
-        {
-          "type": "type",
+          "type": "variantCoproductMember",
           "named": true
         }
       ]
@@ -552,6 +571,25 @@
         },
         {
           "type": "productTypeDecl",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "variantCoproductMember",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "ident",
+          "named": true
+        },
+        {
+          "type": "type",
           "named": true
         }
       ]

@@ -4,3 +4,15 @@ makeVector<T>(): Vec<T> {
 }
 
 string test = "hello world";
+
+T = int where self == 0;
+
+Vec<T, usize n> {
+    ptr<T> data;
+}
+
+Flags [
+    const int FLAG_0 = 0;
+
+    Type variant;
+]

@@ -52,7 +52,10 @@ export default grammar({
 
         productTypeDecl: $ => seq('{', repeat1(seq(optional($.type), $.ident, ';')), '}'),
 
-        coproductTypeDecl: $ => seq('[', repeat(choice(seq('const', $.type, $.ident, '=', $.expr, ';'), seq($.type, optional($.ident), ';'))), ']'),
+        coproductTypeDecl: $ => seq('[', repeat(choice($.constCoproductMember, $.variantCoproductMember)), ']'),
+
+        constCoproductMember: $ => seq('const', $.type, $.ident, '=', $.expr, ';'),
+        variantCoproductMember: $ => seq($.type, optional($.ident), ';'),
 
         globalVar: $ => seq(optional($.type), $.ident, '=', $.expr, ';'),
 
